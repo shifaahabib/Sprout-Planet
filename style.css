@@ -1,4 +1,3 @@
-/* General Reset */
 body {
   margin: 0;
   font-family: 'Segoe UI', sans-serif;
@@ -12,13 +11,12 @@ body {
 }
 
 
-/* Title Section */
 h1, h2 {
   text-align: center;
   color: #2c6e49;
 }
 
-/* Intro Section */
+
 .content {
   max-width: 700px;
   margin: 20px auto;
@@ -28,7 +26,7 @@ h1, h2 {
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
 }
 
-/* Activity Section */
+
 .activities-info {
   margin: 40px auto;
   max-width: 1000px;
@@ -63,7 +61,7 @@ h1, h2 {
   font-size: 1.5rem;
 }
 
-/* Modal Styling */
+
 .modal {
   position: fixed;
   top: 0;
@@ -215,3 +213,4 @@ form input, form textarea {
 .form-container button:hover {
   background-color: #245e4a;
 }
+
