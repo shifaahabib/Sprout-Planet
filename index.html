@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sprout Planet</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- Header Section -->
+  <header>
+    <h1>Welcome to Sprout Planet 🌱</h1>
+    <p class="center-text">Track your child's daily activities easily!</p>
+  </header>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <ul>
+      <li><a href="#about">About Us</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="#login">Login</a></li>
+      <li><a href="#comments">Comments</a></li>
+      <li><a href="#psychologist">Psychologist Panel</a></li>
+      <li><a href="#topPsychologists">Top Psychologists</a></li>
+    </ul>
+  </nav>
+
+  <!-- Why Use Section -->
+  <section class="content">
+    <h2>Why Use Sprout Planet?</h2>
+    <p>🌟 Sprout Planet helps parents, teachers, and psychologists understand a child’s daily routine.</p>
+    <ul>
+      <li>✅ Monitor daily activities like play, sleep, study, and screen time</li>
+      <li>✅ Identify patterns and improve healthy habits</li>
+      <li>✅ Easy-to-use, visual, and kid-friendly design</li>
+      <li>✅ Useful insights to support a child's mental and physical development</li>
+    </ul>
+  </section>
+
+  <!-- Activities Info Panel -->
+  <section class="activities-info" id="activitiesInfo">
+    <h2>Track These Key Activities</h2>
+    <div class="cards-container">
+      <div class="card" onclick="openActivityModal('Study', 'Helps monitor focus and learning hours.', 'study')">
+        <h3>📚 Study</h3>
+        <p>Tap to track study time</p>
+      </div>
+
+      <div class="card" onclick="openActivityModal('Sleep', 'Improves physical & emotional well-being.', 'sleep')">
+        <h3>🛌 Sleep</h3>
+        <p>Tap to track sleep time</p>
+      </div>
+
+      <div class="card" onclick="openActivityModal('Play', 'Encourages creativity and fun.', 'play')">
+        <h3>🧸 Play</h3>
+        <p>Tap to track play time</p>
+      </div>
+
+      <div class="card" onclick="openActivityModal('Mobile/Game', 'Track mobile/gaming time.', 'mobile')">
+        <h3>📱 Mobile/Game</h3>
+        <p>Tap to track screen time</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Activity Modal -->
+  <div class="modal hidden" id="activityModal">
+    <div class="modal-content">
+      <h3 id="modalTitle">Activity</h3>
+      <p id="modalDesc">Description</p>
+      <label>Hours:
+        <input type="number" id="modalInput" min="0" max="24" />
+      </label>
+      <br />
+      <button class="btn" onclick="saveActivityFromModal()">Save</button>
+      <button class="btn cancel" onclick="closeModal()">Close</button>
+    </div>
+  </div>
+
+  <!-- About Us -->
+  <section id="about" class="section">
+    <h2>About Us</h2>
+    <p class="center-text">Sprout Planet is created by child development experts to help track and balance children’s daily routines. We aim to support healthy growth through smart insights.</p>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section">
+  <h2>Contact Us</h2>
+  <form class="form-container">
+    <label for="email">Email:</label>
+    <input type="email" id="email" required />
+    <label for="message">Message:</label>
+    <textarea id="message" required></textarea>
+    <button type="submit">Send</button>
+  </form>
+</section>
+
+
+  <!-- Login -->
+  <section class="center-text" id="login" class="section">
+    <h2>Login</h2>
+    <form>
+      <label for="username">Username:</label>
+      <input type="text" id="username" required />
+      <br />
+      <label for="password">Password:</label>
+      <input type="password" id="password" required />
+      <br />
+      <button type="submit">Login</button>
+    </form>
+  </section>
+
+  <!-- Comments -->
+  <section class="center-text" id="comments" class="section">
+    <h2>Leave a Comment</h2>
+    <form id="commentForm">
+      <input type="text" id="name" placeholder="Your name" required />
+      <br />
+      <textarea id="comment" placeholder="Your comment" required></textarea>
+      <br />
+      <button type="submit">Post Comment</button>
+    </form>
+    <div id="commentList"></div>
+  </section>
+
+  <!-- Psychologist Tools -->
+  <section id="psychologist" class="section">
+  <h2>👩‍⚕️ Psychologist Panel</h2>
+  <p class="center-text">Track and prescribe for each child’s activities:</p>
+  <form class="form-container" id="prescriptionForm">
+    <label for="childName">Child's Name:</label>
+    <input type="text" id="childName" required />
+    <label for="activityReport">Activity Observation:</label>
+    <textarea id="activityReport" required></textarea>
+    <label for="prescription">Prescription/Advice:</label>
+    <textarea id="prescription" required></textarea>
+    <button type="submit">Save Prescription</button>
+  </form>
+  <div id="prescriptionLog"></div>
+</section>
+
+
+  <!-- Top 5 World Psychologists -->
+  <section id="topPsychologists" class="section">
+    <h2>🌍 World's Top 5 Child Psychologists</h2>
+    <ul>
+      <li><strong>1. Dr. Daniel J. Siegel</strong> – <a href="https://drdansiegel.com" target="_blank">Book Appointment</a></li>
+      <li><strong>2. Dr. Laura Markham</strong> – <a href="https://www.ahaparenting.com" target="_blank">Book Appointment</a></li>
+      <li><strong>3. Dr. Shefali Tsabary</strong> – <a href="https://www.drshefali.com" target="_blank">Book Appointment</a></li>
+      <li><strong>4. Dr. Ross Greene</strong> – <a href="https://www.livesinthebalance.org" target="_blank">Book Appointment</a></li>
+      <li><strong>5. Dr. Nadine Burke Harris</strong> – <a href="https://www.centerforyouthwellness.org" target="_blank">Book Appointment</a></li>
+    </ul>
+  </section>
+  <!-- Thank You Section -->
+<section id="thankYou" class="section">
+  <h2>🙏 Thank You for Visiting Sprout Planet!</h2>
+  <p>We appreciate your time and effort in tracking your child's development. Together, we grow better. 💚</p>
+</section>
+
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+</body>
+
+</html>
